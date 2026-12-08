@@ -1,0 +1,44 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 52px;
+  padding: 0.85rem 1.6rem;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-btn);
+  background: var(--cta-yellow);
+  color: var(--maroon);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 3px 4px 0 rgba(26, 26, 26, 0.12);
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button:hover {
+  background: var(--cta-yellow-hover);
+  transform: translateY(-2px);
+  box-shadow: 4px 6px 0 rgba(26, 26, 26, 0.14);
+}
+
+.button:active {
+  transform: translateY(1px);
+  box-shadow: 1px 2px 0 rgba(26, 26, 26, 0.12);
+}
+
+.wide {
+  width: min(100%, 420px);
+}
+
+.maroon {
+  background: var(--maroon);
+  color: var(--white);
+  border-color: var(--maroon-deep);
+}
+
+.maroon:hover {
+  background: var(--maroon-deep);
+}

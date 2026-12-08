@@ -1,0 +1,140 @@
+.home {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  padding: 7.5rem 1.5rem 3.25rem;
+  background-color: var(--cream);
+  background-image: url('/paper-texture.jpg');
+  background-size: 320px auto;
+  background-repeat: repeat;
+  background-position: top left;
+  text-align: center;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 720px);
+  margin: 0 auto;
+  padding-inline: clamp(3rem, 10vw, 5.5rem);
+}
+
+.brandRow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.title {
+  font-size: clamp(2.4rem, 8vw, 4.4rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.projectTag {
+  display: inline-block;
+  padding: 0.1rem 0.7rem 0.25rem;
+  background: var(--highlight-yellow);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 500;
+  transform: rotate(-1deg);
+}
+
+.est {
+  display: inline-block;
+  margin-top: 0.85rem;
+  padding: 0.15rem 0.45rem;
+  background: var(--highlight-blue);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.mission {
+  margin: 1.35rem auto 0;
+  max-width: 38rem;
+  font-size: clamp(1rem, 2.4vw, 1.15rem);
+  color: var(--ink-soft);
+}
+
+.mission strong {
+  font-weight: 800;
+}
+
+.recruit {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  padding: 3.5rem 1.5rem 4.5rem;
+  /* Solid wash — no gradient */
+  background-color: #fff3a8;
+}
+
+.recruitInner {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 980px);
+  margin: 0 auto;
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+  padding-inline: clamp(2rem, 8vw, 4rem);
+}
+
+.recruitCopy {
+  text-align: left;
+}
+
+.recruitTitle {
+  font-size: clamp(1.7rem, 4.5vw, 2.6rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.recruitCopy p {
+  margin-bottom: 0.85rem;
+  font-size: 1.05rem;
+}
+
+.recruitCopy strong {
+  font-weight: 800;
+}
+
+.footnote {
+  margin-top: 1rem !important;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ctaWrap {
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 820px) {
+  .recruitInner {
+    grid-template-columns: 1.4fr 0.8fr;
+  }
+
+  .ctaWrap {
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 720px) {
+  .heroInner {
+    padding-inline: clamp(2.75rem, 14vw, 3.75rem);
+  }
+}

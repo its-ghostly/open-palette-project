@@ -1,0 +1,77 @@
+.card {
+  width: min(100%, 480px);
+  margin: 1.5rem auto 0;
+  padding: 1.5rem 1.35rem 1.35rem;
+  border: 2.5px solid #d4894a;
+  border-radius: var(--radius-card);
+  background: #fff4b8;
+  box-shadow: var(--shadow-soft);
+  text-align: left;
+}
+
+.title {
+  text-align: center;
+  color: var(--maroon);
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 0.9rem;
+}
+
+.field label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border: 1.5px solid rgba(139, 46, 58, 0.35);
+  border-radius: 10px;
+  background: #fff8d6;
+  padding: 0.7rem 0.85rem;
+  color: var(--ink);
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: 2px solid var(--maroon);
+  outline-offset: 1px;
+}
+
+.field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 0.35rem;
+}
+
+.status {
+  margin-top: 0.85rem;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.ok {
+  color: #2e7d32;
+}
+
+.err {
+  color: var(--maroon-deep);
+}
+
+.note {
+  margin-top: 0.75rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: rgba(26, 26, 26, 0.55);
+}

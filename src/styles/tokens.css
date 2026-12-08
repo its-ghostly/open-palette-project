@@ -1,0 +1,31 @@
+:root {
+  --cream: #f7f3e8;
+  --cream-deep: #efe8d6;
+  --paper: #f3f0e8;
+  --paper-speckle: #ebe6da;
+  --ink: #1a1a1a;
+  --ink-soft: #2c2c2c;
+  --maroon: #8b2e3a;
+  --maroon-deep: #6e2230;
+  --cta-yellow: #f5d547;
+  --cta-yellow-hover: #efc820;
+  --highlight-blue: #a8d4f0;
+  --highlight-yellow: #ffe566;
+  --white: #ffffff;
+  --nav-pill: #ffffff;
+  --hero-text: #ffffff;
+
+  --font-display: 'Open Sauce One', system-ui, sans-serif;
+  --font-body: 'Open Sauce One', system-ui, sans-serif;
+  --font-accent: 'Open Sauce One', system-ui, sans-serif;
+
+  --radius-pill: 999px;
+  --radius-btn: 14px;
+  --radius-card: 18px;
+  --shadow-soft: 0 8px 24px rgba(40, 20, 30, 0.08);
+  --shadow-tape: 0 2px 8px rgba(40, 20, 30, 0.12);
+
+  --header-h: 88px;
+  --max-w: 960px;
+  --side-scribble: 72px;
+}
