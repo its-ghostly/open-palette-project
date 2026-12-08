@@ -1,0 +1,18 @@
+.border {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background-image: url('/scribble-border.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  animation: scribble-in 0.85s ease both;
+}
+
+@media (max-width: 720px) {
+  .border {
+    background-size: 135% 100%;
+    opacity: 0.95;
+  }
+}

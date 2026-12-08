@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { ScribbleBorder } from './ScribbleBorder'
 import styles from './ScribbleFrame.module.css'
 
 type ScribbleFrameProps = {
@@ -16,6 +17,7 @@ export function ScribbleFrame({
     <section
       className={`${styles.frame} ${yellowWash ? styles.yellowWash : ''} ${className}`}
     >
+      <ScribbleBorder />
       <div className={styles.inner}>{children}</div>
     </section>
   )

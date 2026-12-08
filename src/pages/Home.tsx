@@ -1,11 +1,13 @@
 import { Header } from '../components/Header'
 import { CtaButton } from '../components/CtaButton'
+import { ScribbleBorder } from '../components/ScribbleBorder'
 import { site } from '../config/site'
 import styles from './Home.module.css'
 
 export function Home() {
   return (
     <div className={`page ${styles.home}`}>
+      <ScribbleBorder />
       <section className={styles.hero}>
         <Header />
         <div className={`${styles.heroInner} fade-up`}>

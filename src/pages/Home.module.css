@@ -23,7 +23,7 @@
   z-index: 1;
   width: min(100%, 720px);
   margin: 0 auto;
-  padding-inline: clamp(3rem, 10vw, 5.5rem);
+  padding-inline: clamp(3.5rem, 12vw, 6rem);
 }
 
 .brandRow {
@@ -88,7 +88,7 @@
   display: grid;
   gap: 1.75rem;
   align-items: center;
-  padding-inline: clamp(2rem, 8vw, 4rem);
+  padding-inline: clamp(3.5rem, 12vw, 6rem);
 }
 
 .recruitCopy {
