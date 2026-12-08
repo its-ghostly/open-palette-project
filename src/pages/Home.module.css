@@ -16,6 +16,7 @@
   background-repeat: repeat;
   background-position: top left;
   text-align: center;
+  overflow: hidden;
 }
 
 .heroInner {
@@ -88,7 +89,7 @@
   display: grid;
   gap: 1.75rem;
   align-items: center;
-  padding-inline: clamp(3.5rem, 12vw, 6rem);
+  padding-inline: clamp(1.5rem, 6vw, 3rem);
 }
 
 .recruitCopy {
