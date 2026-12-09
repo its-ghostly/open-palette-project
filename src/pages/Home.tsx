@@ -1,6 +1,5 @@
 import { Header } from '../components/Header'
 import { CtaButton } from '../components/CtaButton'
-import { ScribbleBorder } from '../components/ScribbleBorder'
 import { site } from '../config/site'
 import styles from './Home.module.css'
 
@@ -8,14 +7,16 @@ export function Home() {
   return (
     <div className={`page ${styles.home}`}>
       <section className={styles.hero}>
-        <ScribbleBorder />
         <Header />
         <div className={`${styles.heroInner} fade-up`}>
           <div className={styles.brandRow}>
             <h1 className={styles.title}>Open Palette</h1>
             <span className={styles.projectTag}>project</span>
           </div>
-          <p className={styles.est}>est. {site.established}.</p>
+          <p className={styles.est}>
+            <span className={styles.estMark} aria-hidden="true" />
+            <span className={styles.estText}>est. {site.established}.</span>
+          </p>
           <p className={styles.mission}>
             A youth-run nonprofit that turns volunteer&apos;s{' '}
             <strong>artwork</strong> into postcards that will be donated to kids,
