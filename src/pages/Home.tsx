@@ -1,4 +1,6 @@
 import { Header } from '../components/Header'
+import { ScribbleBorder } from '../components/ScribbleBorder'
+import { TextWash } from '../components/TextWash'
 import { CtaButton } from '../components/CtaButton'
 import { site } from '../config/site'
 import styles from './Home.module.css'
@@ -7,8 +9,10 @@ export function Home() {
   return (
     <div className={`page ${styles.home}`}>
       <section className={styles.hero}>
+        <ScribbleBorder />
         <Header />
         <div className={`${styles.heroInner} fade-up`}>
+          <TextWash className={styles.textWash} />
           <div className={styles.brandRow}>
             <h1 className={styles.title}>Open Palette</h1>
             <span className={styles.projectTag}>project</span>

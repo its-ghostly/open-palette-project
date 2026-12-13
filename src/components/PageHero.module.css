@@ -1,39 +1,47 @@
 .hero {
   position: relative;
   min-height: 280px;
-  padding: 7.5rem 1.5rem 3.5rem;
+  padding: 8.5rem 1.5rem 3.5rem;
   display: grid;
   place-items: center;
   text-align: center;
   color: var(--hero-text);
   overflow: hidden;
-  background-color: #f0b8c8;
-  background-image: url('/hero-gradient.jpg');
-  background-size: cover;
-  background-position: center;
+  isolation: isolate;
+  background-color: var(--paper);
+  /* Paper underneath, rainbow gradient on top */
+  background-image:
+    url('/hero-gradient.jpg'),
+    url('/paper-soft.jpg');
+  background-size:
+    cover,
+    320px auto;
+  background-position:
+    center,
+    top left;
+  background-repeat:
+    no-repeat,
+    repeat;
+  background-blend-mode: multiply, normal;
   image-rendering: auto;
 }
 
-.hero::after {
-  content: '';
+/* Tiny white specks only, one white, sparse enough to stay quiet. */
+.hero::before {
+  content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(40, 20, 40, 0.1) 0%,
-    rgba(40, 20, 40, 0.04) 50%,
-    rgba(40, 20, 40, 0.14) 100%
-  );
+  z-index: 0;
   pointer-events: none;
+  background-image: url("/grain.png");
+  background-repeat: repeat;
+  background-size: 220px 220px;
 }
 
 .titles {
   position: relative;
   z-index: 1;
   padding: 0.75rem 1.25rem;
-  border-radius: 18px;
-  background: rgba(60, 25, 50, 0.18);
-  backdrop-filter: blur(2px);
 }
 
 .brand {
@@ -42,7 +50,9 @@
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  text-shadow: 0 2px 16px rgba(40, 20, 40, 0.4);
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.35),
+    0 2px 14px rgba(40, 20, 40, 0.22);
 }
 
 .pageTitle {
@@ -51,12 +61,14 @@
   font-style: italic;
   font-weight: 500;
   font-size: clamp(2.2rem, 7vw, 3.6rem);
-  text-shadow: 0 2px 16px rgba(40, 20, 40, 0.4);
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.35),
+    0 2px 14px rgba(40, 20, 40, 0.22);
 }
 
 @media (min-width: 861px) {
   .hero {
     min-height: 320px;
-    padding-top: 8.5rem;
+    padding-top: 9.5rem;
   }
 }

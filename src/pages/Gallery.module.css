@@ -1,0 +1,108 @@
+.intro {
+  text-align: center;
+  display: grid;
+  gap: 0.85rem;
+  justify-items: center;
+  margin-bottom: 2rem;
+}
+
+.heading {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.copy {
+  max-width: 36rem;
+  font-size: 1.08rem;
+}
+
+.note {
+  max-width: 34rem;
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+}
+
+.note a {
+  color: var(--maroon);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.grid {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 42rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem 1.25rem;
+  align-items: start;
+}
+
+.card {
+  display: block;
+  width: 100%;
+  padding: 0.35rem;
+  border: 0;
+  background: #fffdf8;
+  box-shadow: 0 6px 18px rgba(40, 20, 30, 0.12);
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.itemCredit {
+  margin: 0.55rem 0 0;
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.card:hover img,
+.card:focus-visible img {
+  transform: scale(1.03);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background: rgba(20, 15, 20, 0.72);
+  cursor: zoom-out;
+}
+
+.close {
+  position: absolute;
+  top: 1rem;
+  right: 1.1rem;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightboxImg {
+  max-width: min(920px, 100%);
+  max-height: min(80vh, 100%);
+  object-fit: contain;
+  cursor: default;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.credit {
+  margin-top: 0.75rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+}

@@ -6,6 +6,8 @@ const links = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
   { to: '/volunteer', label: 'Volunteer' },
+  { to: '/gallery', label: 'Gallery' },
+  { to: '/create', label: 'Create a Postcard' },
   { to: '/chapters', label: 'Start a Chapter' },
   { to: '/support', label: 'Support Us' },
   { to: '/contact', label: 'Contact' },

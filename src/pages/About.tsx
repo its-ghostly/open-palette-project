@@ -21,7 +21,7 @@ export function About() {
         <PageHero title="About" />
       </div>
 
-      <ScribbleFrame yellowWash>
+      <ScribbleFrame>
         <div className={`${styles.who} fade-up`}>
           <div className={styles.whoHeader}>
             <img src="/logo.png" alt="" className={styles.miniLogo} />

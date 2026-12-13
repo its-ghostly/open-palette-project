@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" fill="none">
   <!-- rough highlighter / washi stroke -->
   <path
-    fill="#9a9a9a"
-    fill-opacity="0.78"
+    fill="#7eb8e8"
+    fill-opacity="0.82"
     d="M6.2 31.5
        C 18 12.5, 34 9.8, 52 16.2
        C 68 21.8, 82 11.4, 98 14.6
@@ -17,8 +17,8 @@
        C 8.5 36.2, 4.8 34.4, 6.2 31.5 Z"
   />
   <path
-    fill="#b0b0b0"
-    fill-opacity="0.45"
+    fill="#a8d4f0"
+    fill-opacity="0.55"
     d="M10 28
        C 28 18, 46 22, 64 19
        C 86 15.5, 104 24, 126 20

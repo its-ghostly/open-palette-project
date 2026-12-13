@@ -1,5 +1,6 @@
 .frame {
   position: relative;
+  isolation: isolate;
   background-color: var(--paper);
   background-image: url('/paper-texture.jpg');
   background-size: 320px auto;
@@ -8,22 +9,17 @@
   overflow: hidden;
 }
 
-.yellowWash {
-  /* Solid tint only — no gradient overlay */
-  background-color: #fff6c8;
-  background-image: url('/paper-texture.jpg');
-  background-size: 320px auto;
-  background-repeat: repeat;
-  background-position: top left;
-  background-blend-mode: multiply;
-}
-
 .inner {
   position: relative;
   z-index: 1;
   width: min(100% - 2rem, var(--max-w));
   margin: 0 auto;
   padding: 3rem clamp(3.5rem, 12vw, 6rem) 4rem;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
 }
 
 @media (max-width: 720px) {

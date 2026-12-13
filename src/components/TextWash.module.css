@@ -1,0 +1,25 @@
+.wash {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 0;
+  /* Large enough to fully cover copy blocks */
+  width: min(175%, 64rem);
+  height: min(175%, 72rem);
+  min-height: 120%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background-image: url('/halftone-wash-square.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  opacity: 0.98;
+}
+
+@media (max-width: 720px) {
+  .wash {
+    width: min(190%, 100vw);
+    height: min(185%, 80rem);
+    min-height: 130%;
+  }
+}

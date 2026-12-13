@@ -10,15 +10,28 @@
 }
 
 .main {
+  position: relative;
+  isolation: isolate;
   flex: 1;
   display: grid;
   place-items: center;
   padding: 8rem 1.5rem 4rem;
   text-align: center;
+  overflow: hidden;
+}
+
+.messageWrap {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 36rem);
+  padding: 2.5rem 1.5rem;
 }
 
 .message {
+  position: relative;
+  z-index: 1;
   max-width: 18ch;
+  margin: 0 auto;
   font-family: var(--font-display);
   font-size: clamp(2rem, 7vw, 3.4rem);
   font-weight: 800;

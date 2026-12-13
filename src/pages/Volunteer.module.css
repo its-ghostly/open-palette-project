@@ -16,6 +16,12 @@
   font-size: 1.08rem;
 }
 
+.copy a {
+  color: var(--maroon);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
 .copy + .copy {
   margin-top: 0.25rem;
 }

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Header } from '../components/Header'
 import { PageHero } from '../components/PageHero'
 import { ScribbleFrame } from '../components/ScribbleFrame'
@@ -20,8 +21,8 @@ export function Volunteer() {
             community — every postcard you make will directly help brighten
             someone else&apos;s day! We are currently working on providing
             in-person volunteering opportunities. Right now you can earn
-            volunteer hours by creating postcard designs and sending them in
-            through the postcard submission form below.
+            volunteer hours by creating postcard designs and submitting them
+            online on the Create a Postcard page.
           </p>
           <p className={styles.copy}>
             Become a part of our wonderful volunteers. Take a minute to fill out
@@ -31,31 +32,11 @@ export function Volunteer() {
             Volunteer Form
           </CtaButton>
 
-          <hr className={styles.divider} />
-
           <p className={styles.copy}>
-            Complete this form to submit your postcards and request verification
-            of your volunteer service hours.
+            Ready to send designs? Mail them in, or use option 2 (virtual
+            submission) on <Link to="/create#submit">Create a Postcard</Link>.
+            Browse the <Link to="/gallery">Gallery</Link> for inspiration.
           </p>
-          <ul className={styles.bullets}>
-            <li>
-              Postcards can be created from any location — any country, state, or
-              continent.
-            </li>
-            <li>No experience or age is required, only effort.</li>
-            <li>
-              We will keep track of your service hours. DM or email us if you
-              would like to know your total.
-            </li>
-            <li>
-              If you enjoy volunteering with us, please consider starting a
-              chapter — a great passion project and extracurricular, with
-              guidance from our team.
-            </li>
-          </ul>
-          <CtaButton formKey="submitPostcards" wide>
-            Submit Postcards for Volunteer Hours
-          </CtaButton>
         </div>
       </ScribbleFrame>
     </div>

@@ -3,32 +3,47 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .hero {
   position: relative;
-  z-index: 1;
+  z-index: 2;
+  isolation: isolate;
   min-height: clamp(460px, 78vw, 680px);
   display: flex;
   flex-direction: column;
-  padding: 6.5rem 1.5rem 2.75rem;
+  padding: 7.75rem 1.5rem 3.5rem;
   background-color: #f3eee4;
-  background-image: url('/home-cover.jpg');
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
+  background-image: url('/paper-texture.jpg');
+  background-size: 320px auto;
+  background-repeat: repeat;
+  background-position: top left;
   text-align: center;
+  /* Keep doodles on the paper — don't spill into the yellow section */
   overflow: hidden;
 }
 
 .heroInner {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   width: min(100%, 720px);
   margin: auto;
   padding-inline: clamp(3.5rem, 12vw, 6.5rem);
   padding-block: 1rem 1.5rem;
+}
+
+/* Home only: circular dotted wash behind Open Palette copy */
+.textWash {
+  z-index: -1;
+  width: min(185%, 42rem);
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  background-image: url('/halftone-wash.png');
+  background-size: cover;
 }
 
 .brandRow {
