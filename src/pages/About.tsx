@@ -5,10 +5,8 @@ import styles from './About.module.css'
 
 const reasons = [
   'Service / volunteering hours',
-  'US-based volunteers are eligible for the Presidential Volunteer Service Award',
   'Make a community impact',
   'Expand leadership roles',
-  'Receive recognition (PVSA, NHS, scholarships, VOTM, COTM)',
   'No required experience, age, or background',
   'Spread positivity and foster a love for art!',
 ]
