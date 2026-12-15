@@ -66,12 +66,15 @@ export function CtaButton(props: CtaButtonProps) {
   }
 
   if ('href' in props && props.href) {
+    const openInNewTab =
+      props.href.startsWith('http') || /\.pdf(?:$|[?#])/i.test(props.href)
+
     return (
       <a
         className={classNames(props)}
         href={props.href}
-        target={props.href.startsWith('http') ? '_blank' : undefined}
-        rel={props.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+        target={openInNewTab ? '_blank' : undefined}
+        rel={openInNewTab ? 'noopener noreferrer' : undefined}
       >
         {props.children}
       </a>
